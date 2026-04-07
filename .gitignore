@@ -1,0 +1,24 @@
+# Runtime/output folders (contenido ignorado, estructura preservada con .gitkeep)
+Errores/*
+!Errores/.gitkeep
+Facturas/*
+!Facturas/.gitkeep
+Leido/*
+!Leido/.gitkeep
+procesar/*
+!procesar/.gitkeep
+Reportes/*
+!Reportes/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Local env/cache
+.venv/
+__pycache__/
+*.pyc
+
+# Legacy folder kept out of source control
+old/
+
+# Local generated files
+facturas_detalle.csv
